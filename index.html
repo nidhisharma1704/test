@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,32 +12,46 @@
     <meta name="description"
           content="Welcome to Nidhi's website — a little corner of creativity, technology, and inspiration.">
 
-    <!-- Securiti Cookie Consent SDK -->
+    <!-- ========================================= -->
+    <!-- Securiti Cookie Consent SDK               -->
+    <!-- ========================================= -->
+
     <script>
         (function () {
             var s = document.createElement('script');
 
             s.src = 'https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader.js';
+
             s.setAttribute('data-tenant-uuid', '9c58eae1-9517-4fd3-9797-6a5fbb28e2a3');
             s.setAttribute('data-domain-uuid', 'd07f0f84-8fc4-493b-bfc9-de1fa91ca33a');
             s.setAttribute('data-backend-url', 'https://app.securiti.ai');
             s.setAttribute('data-skip-css', 'false');
+
             s.defer = true;
 
+            // Execute after the SDK has loaded
             s.addEventListener('load', function () {
                 window.setConsentBannerParams({
                     overrideBannerLanguage: {
-                        'https://nidhisharma1704.github.io/test/': 'es'
+                        'https://prd-psor-webpage.w3spaces.com/': 'es'
                     }
                 });
             });
 
+            // Append the SDK script to the document
             var parent_node = document.head || document.body;
             parent_node.appendChild(s);
+
         })();
     </script>
 
+
+    <!-- ========================================= -->
+    <!-- CSS STYLES                                -->
+    <!-- ========================================= -->
+
     <style>
+
         /* ---------- Global Styles ---------- */
 
         * {
@@ -76,6 +91,7 @@
             font: inherit;
         }
 
+
         /* ---------- Background ---------- */
 
         .background {
@@ -83,13 +99,23 @@
             inset: 0;
             z-index: -1;
             overflow: hidden;
+
             background:
-                radial-gradient(ellipse at 10% 10%,
-                    rgba(205, 188, 255, 0.65), transparent 40%),
-                radial-gradient(ellipse at 90% 30%,
-                    rgba(255, 204, 230, 0.65), transparent 38%),
-                radial-gradient(ellipse at 50% 100%,
-                    rgba(195, 224, 255, 0.65), transparent 45%),
+                radial-gradient(
+                    ellipse at 10% 10%,
+                    rgba(205, 188, 255, 0.65),
+                    transparent 40%
+                ),
+                radial-gradient(
+                    ellipse at 90% 30%,
+                    rgba(255, 204, 230, 0.65),
+                    transparent 38%
+                ),
+                radial-gradient(
+                    ellipse at 50% 100%,
+                    rgba(195, 224, 255, 0.65),
+                    transparent 45%
+                ),
                 #faf8ff;
         }
 
@@ -119,6 +145,7 @@
         }
 
         @keyframes float {
+
             0%, 100% {
                 transform: translateY(0) rotate(0deg);
             }
@@ -127,6 +154,7 @@
                 transform: translateY(-25px) rotate(8deg);
             }
         }
+
 
         /* ---------- Navigation ---------- */
 
@@ -186,6 +214,7 @@
             color: white;
         }
 
+
         /* ---------- Hero Section ---------- */
 
         .hero {
@@ -193,9 +222,11 @@
             min-height: 73vh;
             margin: auto;
             padding: 65px 25px 90px;
+
             display: flex;
             align-items: center;
             justify-content: center;
+
             text-align: center;
         }
 
@@ -205,6 +236,7 @@
         }
 
         @keyframes fadeUp {
+
             from {
                 opacity: 0;
                 transform: translateY(22px);
@@ -220,22 +252,29 @@
             display: inline-flex;
             align-items: center;
             gap: 9px;
+
             padding: 10px 17px;
+
             border: 1px solid rgba(121, 85, 217, 0.17);
             border-radius: 40px;
+
             background: rgba(255, 255, 255, 0.65);
             color: var(--purple-dark);
+
             font-size: 13px;
             font-weight: 700;
             letter-spacing: 0.4px;
+
             margin-bottom: 30px;
         }
 
         .status-dot {
             width: 8px;
             height: 8px;
+
             background: #64c89a;
             border-radius: 50%;
+
             box-shadow: 0 0 0 4px rgba(100, 200, 154, 0.15);
         }
 
@@ -254,6 +293,7 @@
                 #b06bd4 48%,
                 #e58dbb 90%
             );
+
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
@@ -262,8 +302,10 @@
         .hero-description {
             max-width: 600px;
             margin: 0 auto;
+
             font-size: 18px;
             line-height: 1.9;
+
             color: var(--muted);
         }
 
@@ -272,6 +314,7 @@
             font-weight: 700;
         }
 
+
         /* ---------- Buttons ---------- */
 
         .hero-actions {
@@ -279,6 +322,7 @@
             justify-content: center;
             align-items: center;
             flex-wrap: wrap;
+
             gap: 15px;
             margin-top: 35px;
         }
@@ -288,11 +332,16 @@
             align-items: center;
             justify-content: center;
             gap: 9px;
+
             padding: 15px 26px;
+
             border-radius: 14px;
+
             font-size: 15px;
             font-weight: 700;
+
             cursor: pointer;
+
             transition:
                 transform 0.25s ease,
                 box-shadow 0.25s ease,
@@ -305,8 +354,15 @@
 
         .button-primary {
             color: white;
-            background: linear-gradient(135deg, #8a68e8, #6846c8);
+
+            background: linear-gradient(
+                135deg,
+                #8a68e8,
+                #6846c8
+            );
+
             box-shadow: 0 10px 25px rgba(104, 70, 200, 0.23);
+
             border: none;
         }
 
@@ -317,6 +373,7 @@
         .button-secondary {
             color: var(--purple-dark);
             background: rgba(255, 255, 255, 0.7);
+
             border: 1px solid rgba(121, 85, 217, 0.2);
         }
 
@@ -324,25 +381,33 @@
             background: white;
         }
 
+
         /* ---------- Feature Cards ---------- */
 
         .features {
             max-width: 1040px;
             margin: 0 auto;
             padding: 0 25px 70px;
+
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
+
             gap: 22px;
         }
 
         .feature-card {
             padding: 28px 24px;
+
             border: 1px solid rgba(255, 255, 255, 0.85);
             border-radius: 22px;
+
             background: rgba(255, 255, 255, 0.58);
+
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
+
             box-shadow: 0 8px 30px rgba(76, 55, 130, 0.05);
+
             transition:
                 transform 0.25s ease,
                 box-shadow 0.25s ease;
@@ -357,9 +422,12 @@
             display: flex;
             align-items: center;
             justify-content: center;
+
             width: 52px;
             height: 52px;
+
             border-radius: 16px;
+
             font-size: 25px;
             margin-bottom: 20px;
         }
@@ -387,12 +455,14 @@
             line-height: 1.8;
         }
 
+
         /* ---------- Welcome Message ---------- */
 
         .welcome-note {
             max-width: 720px;
             margin: 0 auto 65px;
             padding: 0 25px;
+
             text-align: center;
         }
 
@@ -408,12 +478,16 @@
             font-weight: 700;
         }
 
+
         /* ---------- Footer ---------- */
 
         footer {
             border-top: 1px solid rgba(121, 85, 217, 0.1);
+
             padding: 25px 20px;
+
             text-align: center;
+
             color: var(--muted);
             font-size: 13px;
         }
@@ -422,9 +496,11 @@
             color: #d96fa9;
         }
 
+
         /* ---------- Responsive Design ---------- */
 
         @media (max-width: 700px) {
+
             header {
                 padding: 22px 6%;
             }
@@ -460,7 +536,11 @@
             }
         }
 
+
+        /* ---------- Accessibility: Reduced Motion ---------- */
+
         @media (prefers-reduced-motion: reduce) {
+
             *,
             *::before,
             *::after {
@@ -470,139 +550,257 @@
                 transition-duration: 0.01ms !important;
             }
         }
+
     </style>
+
 </head>
+
 
 <body>
 
-    <!-- Decorative Background -->
+    <!-- ========================================= -->
+    <!-- Decorative Background                     -->
+    <!-- ========================================= -->
+
     <div class="background" aria-hidden="true">
         <div class="orb orb-one"></div>
         <div class="orb orb-two"></div>
     </div>
 
-    <!-- Navigation -->
+
+    <!-- ========================================= -->
+    <!-- Navigation                                -->
+    <!-- ========================================= -->
+
     <header>
+
         <nav>
-            <a href="#" class="logo">nidhi<span>.</span></a>
+
+            <a href="#" class="logo">
+                nidhi<span>.</span>
+            </a>
 
             <div class="nav-links">
+
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#interests">Interests</a>
-                <a href="#about" class="nav-button">Say Hello ↗</a>
+
+                <a href="#about" class="nav-button">
+                    Say Hello ↗
+                </a>
+
             </div>
+
         </nav>
+
     </header>
+
+
+    <!-- ========================================= -->
+    <!-- Main Content                              -->
+    <!-- ========================================= -->
 
     <main>
 
-        <!-- Hero Section -->
+        <!-- ---------- Hero Section ---------- -->
+
         <section class="hero" id="home">
+
             <div class="hero-content">
 
                 <div class="eyebrow">
+
                     <span class="status-dot"></span>
+
                     A LITTLE CORNER OF THE INTERNET
+
                 </div>
 
+
                 <h1>
+
                     Hello, I'm Nidhi.<br>
+
                     <span class="gradient-text">
                         Welcome to my world.
                     </span>
+
                 </h1>
 
+
                 <p class="hero-description">
-                    A space for <strong>curiosity, creativity, and technology.</strong>
+
+                    A space for
+                    <strong>curiosity, creativity, and technology.</strong>
+
                     I'm glad you're here! Explore, discover something new,
                     and make yourself at home.
+
                 </p>
 
+
                 <div class="hero-actions">
+
                     <a href="#about" class="button button-primary">
-                        Explore My Website <span>→</span>
+
+                        Explore My Website
+                        <span>→</span>
+
                     </a>
 
-                    <button class="button button-secondary"
-                            onclick="showMessage()">
+
+                    <button
+                        class="button button-secondary"
+                        onclick="showMessage()"
+                    >
+
                         ✨ A Little Surprise
+
                     </button>
+
                 </div>
 
             </div>
+
         </section>
 
-        <!-- Feature Cards -->
+
+        <!-- ---------- Feature Cards ---------- -->
+
         <section class="features" id="interests">
 
+
+            <!-- Technology Card -->
+
             <article class="feature-card">
-                <div class="feature-icon icon-purple">💻</div>
+
+                <div class="feature-icon icon-purple">
+                    💻
+                </div>
+
                 <h2>Technology</h2>
+
                 <p>
+
                     Exploring the digital world, learning new things,
                     and discovering how technology makes life better.
+
                 </p>
+
             </article>
 
+
+            <!-- Creativity Card -->
+
             <article class="feature-card">
-                <div class="feature-icon icon-pink">🎨</div>
+
+                <div class="feature-icon icon-pink">
+                    🎨
+                </div>
+
                 <h2>Creativity</h2>
+
                 <p>
+
                     Appreciating beautiful designs, fresh ideas,
                     and the little details that make things special.
+
                 </p>
+
             </article>
 
+
+            <!-- Always Growing Card -->
+
             <article class="feature-card">
-                <div class="feature-icon icon-blue">🌱</div>
+
+                <div class="feature-icon icon-blue">
+                    🌱
+                </div>
+
                 <h2>Always Growing</h2>
+
                 <p>
+
                     Learning, evolving, embracing new challenges,
                     and believing that there's always more to discover.
+
                 </p>
+
             </article>
+
 
         </section>
 
-        <!-- About Section -->
+
+        <!-- ---------- About Section ---------- -->
+
         <section class="welcome-note" id="about">
+
             <p>
+
                 I believe every great journey begins with curiosity
                 and a willingness to explore. This website is my little
                 space on the internet — a place to experiment, express
                 ideas, and celebrate the joy of learning.
+
             </p>
 
+
             <p class="signature">
+
                 Thanks for stopping by. Make yourself at home! 💜
+
             </p>
+
         </section>
 
     </main>
 
-    <!-- Footer -->
+
+    <!-- ========================================= -->
+    <!-- Footer                                    -->
+    <!-- ========================================= -->
+
     <footer>
+
         Crafted with <span>♥</span> and a little creativity by Nidhi
+
         <br><br>
+
         © <span id="year"></span> Nidhi's Website. All rights reserved.
+
     </footer>
 
+
+    <!-- ========================================= -->
+    <!-- JavaScript                                -->
+    <!-- ========================================= -->
+
     <script>
+
         // Welcome message
+
         function showMessage() {
+
             alert(
                 "Hey there! 💜 Thanks for visiting Nidhi's website. " +
                 "Hope your day is filled with wonderful things! ✨"
             );
+
         }
 
+
         // Automatically update the copyright year
+
         document.getElementById("year").textContent =
             new Date().getFullYear();
 
+
         // Example cookies for testing
         // These are non-sensitive demonstration values.
+
         document.cookie =
             "username=testuser; max-age=3600; path=/; SameSite=Lax";
 
@@ -615,9 +813,13 @@
         document.cookie =
             "region=asia-south1; max-age=3600; path=/; SameSite=Lax";
 
+
         // Display cookies accessible to JavaScript in the browser console.
+
         console.log("Available cookies:", document.cookie);
+
     </script>
 
 </body>
+
 </html>
