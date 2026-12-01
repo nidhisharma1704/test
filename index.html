@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,25 +13,27 @@
 
     <!-- Securiti Cookie Consent SDK -->
     <script>
-    (function () {
-        var s = document.createElement('script');
-        s.src = 'https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader.js';
-        s.setAttribute('data-tenant-uuid', '9c58eae1-9517-4fd3-9797-6a5fbb28e2a3');
-        s.setAttribute('data-domain-uuid', 'd07f0f84-8fc4-493b-bfc9-de1fa91ca33a');
-        s.setAttribute('data-backend-url', 'https://app.securiti.ai');
-        s.setAttribute('data-skip-css', 'false');
-        s.defer = true;
-        s.addEventListener('load', function() {
-            window.setConsentBannerParams({
-                overrideBannerLanguage: {
-                    'https://nidhisharma1704.github.io/test/': 'es'
-                    
-        }
-    });
-});
-        var parent_node = document.head || document.body;
-        parent_node.appendChild(s);
-    })();
+        (function () {
+            var s = document.createElement('script');
+
+            s.src = 'https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader.js';
+            s.setAttribute('data-tenant-uuid', '9c58eae1-9517-4fd3-9797-6a5fbb28e2a3');
+            s.setAttribute('data-domain-uuid', 'd07f0f84-8fc4-493b-bfc9-de1fa91ca33a');
+            s.setAttribute('data-backend-url', 'https://app.securiti.ai');
+            s.setAttribute('data-skip-css', 'false');
+            s.defer = true;
+
+            s.addEventListener('load', function () {
+                window.setConsentBannerParams({
+                    overrideBannerLanguage: {
+                        'https://nidhisharma1704.github.io/test/': 'es'
+                    }
+                });
+            });
+
+            var parent_node = document.head || document.body;
+            parent_node.appendChild(s);
+        })();
     </script>
 
     <style>
@@ -119,6 +122,7 @@
             0%, 100% {
                 transform: translateY(0) rotate(0deg);
             }
+
             50% {
                 transform: translateY(-25px) rotate(8deg);
             }
@@ -205,6 +209,7 @@
                 opacity: 0;
                 transform: translateY(22px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -288,9 +293,10 @@
             font-size: 15px;
             font-weight: 700;
             cursor: pointer;
-            transition: transform 0.25s ease,
-                        box-shadow 0.25s ease,
-                        background 0.25s ease;
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.25s ease;
         }
 
         .button:hover {
@@ -337,8 +343,9 @@
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             box-shadow: 0 8px 30px rgba(76, 55, 130, 0.05);
-            transition: transform 0.25s ease,
-                        box-shadow 0.25s ease;
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
         }
 
         .feature-card:hover {
@@ -489,6 +496,7 @@
     </header>
 
     <main>
+
         <!-- Hero Section -->
         <section class="hero" id="home">
             <div class="hero-content">
@@ -583,8 +591,10 @@
     <script>
         // Welcome message
         function showMessage() {
-            alert("Hey there! 💜 Thanks for visiting Nidhi's website. " +
-                  "Hope your day is filled with wonderful things! ✨");
+            alert(
+                "Hey there! 💜 Thanks for visiting Nidhi's website. " +
+                "Hope your day is filled with wonderful things! ✨"
+            );
         }
 
         // Automatically update the copyright year
